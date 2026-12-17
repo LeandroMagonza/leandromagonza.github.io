@@ -6,11 +6,12 @@ const games = [
       "An isekai golf roguelite: a wizard summoned a knight in shining armor and got a golfer with his clubs instead. Defend the city gate from the hordes with perfect swings: pick the club, aim, charge and nail the timing. Every enemy brings a power to answer, you build your knight with fire, ice, lightning and wind between waves, and a friend can join as Abe, the wizard, from a link. Built with Three.js and TypeScript; free demo and full game on itch.io.",
     playLink: "https://forja-de-almas.itch.io/golf-knight",
     siteLink: "https://golf-knight.com",
+    testerLink: "https://golf-knight.com/#amigos",
     images: [
-      "golfKnight.png",
-      "golfKnight1.png",
-      "golfKnight2.png",
-      "golfKnight3.png"
+      "golfKnight.webp",
+      "golfKnight1.webp",
+      "golfKnight2.webp",
+      "golfKnight3.webp"
     ]
   },
   {
@@ -153,6 +154,7 @@ const LINK_TYPES = [
   { key: "playLink", icon: "fas fa-gamepad", label: "Play Demo" },
   { key: "codeLink", icon: "fas fa-code", label: "Code" },
   { key: "siteLink", icon: "fas fa-globe", label: "Website" },
+  { key: "testerLink", icon: "fas fa-key", label: "Testers" },
   { key: "updateLink", icon: "fas fa-bullhorn", label: "Update" }
 ];
 

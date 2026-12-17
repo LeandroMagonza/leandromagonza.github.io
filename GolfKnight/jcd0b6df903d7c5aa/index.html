@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Golf Knight</title>
+<script>
+  // Conservá el marcador original, también si termina en index.html.
+  const folder = location.pathname.split('/')[2];
+  if (/^j[a-f0-9]{16}$/.test(folder)) {
+    location.replace('https://golf-knight.com/' + folder + '/' + location.search + location.hash);
+  }
+</script>
+<a href="https://golf-knight.com/#amigos">Acceso para testers de Golf Knight</a>
+</html>
